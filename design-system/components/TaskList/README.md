@@ -12,7 +12,7 @@ A checklist with square checkboxes: an open box, or a filled square inside a rin
 ## Contrast
 - Dark: the nord7 box is 5.99:1 on the ground. Light: the nord9 box is 2.69:1 on white, under the 3:1 a control needs. Kept from the source.
 - Done text is deliberately faint: 3.97:1 dark, 2.00:1 light.
-- Light high contrast: done text is `nord3` at 7.38:1; the box turns nord10, 4.03:1 on white.
+- Light high contrast: done text is `nord2` at 8.63:1, so the strike-through alone marks it; the box turns nord10, 4.03:1 on white.
 
 ## Don't
 - Don't round the box. Square is the one shape rule NORD sets on controls.

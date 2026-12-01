@@ -70,7 +70,7 @@ The dark theme is close to AA throughout. The light theme is not: most Aurora an
 - Headings h1–h4 (24px and up) use the lighter `nord11-hc-large`, `nord13-hc-large`, `nord14-hc-large` and `nord15-hc-large`, at 4.5:1 on white, so the ladder still reads as red, yellow, green and purple. h5 and h6 are smaller, so they take `nord7-hc` and `nord9-hc`.
 - Separate panes with `background-modifier-border` (`nord3-hc-line`, 3.47:1 on white, 3.01:1 on nord6), not by shade alone. Graph edges use the same gray.
 - Selection and jump-target tints drop from red at 60% and 30% to 17%, and the cursor line stays at 10%, so `text-normal` keeps 7:1 on all three.
-- The checkbox outline is nord10 (4.03:1); tag text is nord2 (7.09:1 on `tag-background`); done tasks are nord3 (7.38:1).
+- The checkbox outline is nord10 (4.03:1); tag text is nord2 (7.09:1 on `tag-background`); done tasks are nord2 (8.63:1), marked by the strike-through rather than a lighter color.
 - Highlights sit on `nord13-hc-tint`, a paler yellow, so both `text-highlight-fg` (9.25:1) and a red link inside a highlight (7.03:1) clear 7:1.
 - Use the `-hc` primitives only through the Light high contrast theme. In Dark and Light, keep to the sixteen.
 - Mermaid tokens keep their Light values; diagram text sits on Mermaid's own fills, which NORD does not control.

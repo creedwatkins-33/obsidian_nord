@@ -4,7 +4,7 @@ A month grid for daily notes: week numbers and today in yellow (orange in light)
 
 ## Use
 - Markup: `div.nd-cal` (an 8-column grid) with a row of `span.nd-cal-head`, then per week a `span.nd-cal-week` and seven `span.nd-cal-day`.
-- Week numbers: `calendar-week`. Today: `is-today`, `calendar-today` at `bold-weight`. Days outside the month: `is-other`.
+- Week numbers: `calendar-week`. Today: `is-today`, `calendar-today` at `bold-weight`. Days outside the month: `is-other`, in `checklist-done-color`, the system's faded text: 3.50:1 on the dark sidebar; Light high contrast drops the fade (7.49:1).
 - Hover (`is-hover` or `:hover`): `calendar-hover` text on `calendar-background-hover`.
 - Month title: `ui-large`, the year in `accent`, as the theme's screenshots show it.
 - Digits are tabular so the columns line up.

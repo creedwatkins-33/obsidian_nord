@@ -98,7 +98,7 @@ body { margin: 0; font-family: var(--font-verdana); font-size: 16px; line-height
 .nd-cal-head { font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-muted); }
 .nd-cal-week { font-size: 10px; color: var(--calendar-week); }
 .nd-cal-day { color: var(--text-normal); }
-.nd-cal-day.is-other { color: var(--text-muted); opacity: 0.5; }
+.nd-cal-day.is-other { color: var(--checklist-done-color); }
 .nd-cal-day.is-today { color: var(--calendar-today); font-weight: var(--bold-weight); }
 .nd-cal-day:hover, .nd-cal-day.is-hover { color: var(--calendar-hover); background: var(--calendar-background-hover); }
 .nd-cal-title { font-size: 20px; line-height: 1.3; font-weight: var(--bold-weight); color: var(--text-normal); }
