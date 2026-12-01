@@ -4,7 +4,7 @@ A note embedded in another note, marked by a 6px double rule in the accent on it
 
 ## Use
 - Markup: `div.nd-embed` holding a `div.nd-embed-title` (the embedded note's name) and its content.
-- Rule: `embed-border-left` (6px double) in `accent`. Title: `color-yellow` at `tab-font-weight` (500). The embed sits in body text, set in Verdana, which has no Medium, so the title renders at Verdana Regular and stands apart by color, not weight.
+- Rule: `embed-border-left` (6px double) in `accent`. Title: `color-yellow` at `bold-weight` (700, Verdana Bold, since the embed sits in body text).
 - Content keeps every other NORD style: links, tags, code, headings.
 
 ## Contrast

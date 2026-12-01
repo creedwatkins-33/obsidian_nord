@@ -69,7 +69,7 @@ body { margin: 0; font-family: var(--font-verdana); font-size: 16px; line-height
 
 /* Embed */
 .nd-embed { border-left: var(--embed-border-left) var(--accent); padding: var(--size-4-2) var(--size-4-3); display: flex; flex-direction: column; gap: var(--size-2-2); }
-.nd-embed-title { font-weight: var(--tab-font-weight); color: var(--color-yellow); }
+.nd-embed-title { font-weight: var(--bold-weight); color: var(--color-yellow); }
 
 /* Dataview inline field */
 .nd-field { display: inline-flex; font-family: var(--font-menlo); font-size: 0.875em; line-height: 1.5; }
