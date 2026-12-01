@@ -3,9 +3,9 @@
 Bold and italic are colored as well as weighted, and highlights, selection and the cursor line are tinted, so emphasis reads at a glance in a long note.
 
 ## Use
-- Bold: `nd-strong`, weight `bold-weight` (600) in `bold-color`: yellow in dark, green in light.
+- Bold: `nd-strong`, weight `bold-weight` (700, Seravek Bold) in `bold-color`: yellow in dark, green in light.
 - Italic: `nd-em`, in `italic-color`, which always matches `bold-color`. Italic keeps the body weight.
-- Highlight (`==text==`, search matches): `nd-mark`, `text-highlight-fg` (nord0) on `text-highlight-bg`, frost in dark and yellow in light. A link inside a highlight turns nord11 at 600 so it stays visible on the yellow.
+- Highlight (`==text==`, search matches): `nd-mark`, `text-highlight-fg` (nord0) on `text-highlight-bg`, frost in dark and yellow in light. A link inside a highlight turns `color-red` at `bold-weight` so it stays visible on the yellow.
 - Selection: `text-selection`, red at 60%. Jump target: `flashing-background`, red at 30%. Cursor line: `cursor-line-background`, red at 20% in dark and 10% in light.
 
 ## Don't

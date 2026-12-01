@@ -1,6 +1,6 @@
 /* NORD element styles, hand-written from obsidian_nord/theme.css. Every color is a token. */
 
-body { margin: 0; font-family: var(--font-verdana, var(--font-sans)); font-size: 16px; line-height: 1.5; background: var(--background-primary); color: var(--text-normal); }
+body { margin: 0; font-family: var(--font-seravek, var(--font-sans)); font-size: 16px; line-height: 1.5; background: var(--background-primary); color: var(--text-normal); }
 
 .nd-stage { display: flex; flex-direction: column; gap: var(--size-4-3); padding: var(--size-4-4) var(--size-4-5); }
 .nd-row { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; gap: var(--size-4-3); }
@@ -9,7 +9,7 @@ body { margin: 0; font-family: var(--font-verdana, var(--font-sans)); font-size:
 .nd-p { margin: 0; }
 
 /* Interface text: tree, tabs, calendar, captions, legends */
-.nd-caption, .nd-tree, .nd-tabs, .nd-cal, .nd-cal-title, .nd-legend { font-family: var(--font-open-sans, var(--font-sans)); }
+.nd-caption, .nd-tree, .nd-tabs, .nd-cal, .nd-cal-title, .nd-legend { font-family: var(--font-seravek, var(--font-sans)); }
 
 /* Headings */
 .nd-h { margin: 0; font-family: var(--font-work-sans, var(--font-sans)); font-weight: 500; line-height: 1.3; }
@@ -25,7 +25,7 @@ body { margin: 0; font-family: var(--font-verdana, var(--font-sans)); font-size:
 .nd-strong { font-weight: var(--bold-weight); color: var(--bold-color); }
 .nd-em { font-style: italic; color: var(--italic-color); }
 .nd-mark { background: var(--text-highlight-bg); color: var(--text-highlight-fg); }
-.nd-mark .nd-link { color: var(--color-red); font-weight: 600; }
+.nd-mark .nd-link { color: var(--color-red); font-weight: var(--bold-weight); }
 .nd-selection { background: var(--text-selection); }
 .nd-flash { background: var(--flashing-background); }
 .nd-cursor-line { display: block; background: var(--cursor-line-background); }
