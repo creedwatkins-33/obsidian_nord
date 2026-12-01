@@ -77,11 +77,16 @@ The dark theme is close to AA throughout. The light theme is not: most Aurora an
 
 ## Typography
 
-- Three faces, one job each. Headings in Work Sans (`work-sans`). Everything else that is text in Seravek (`seravek`): body copy and bold, and the app's own labels, which are tabs, the file tree, the calendar, menus and the status bar (`ui-large`, `ui-medium`, `ui-small`, `ui-smaller`, `tab`). Code in Menlo (`menlo`), then the platform monospace.
-- Seravek is a macOS face. Apple lists it among the "Document-support fonts", which apps get when they ask for it by name, as a CSS font stack does; it does not appear in font menus. Windows and Linux have no Seravek, so the stack is `Seravek, "Open Sans", sans-serif`.
-- Load Work Sans (500) and Open Sans (400, 500 and 700, with italics at 400 and 700) from Google Fonts. Open Sans is there only as Seravek's stand-in. Menlo ships with macOS; other platforms fall back to their own monospace.
+- Three faces, one job each. Headings in Work Sans (`work-sans`). Everything else that is text in Seravek (`seravek`): body copy and bold, and the app's own labels, which are tabs, the file tree, the calendar, menus and the status bar (`ui-large`, `ui-medium`, `ui-small`, `ui-smaller`, `tab`). Code in Menlo (`menlo`).
+- NORD is made for macOS. Each stack carries backups in case it ever runs on Windows or Linux:
+  - `seravek`: `Seravek, "Segoe UI", Ubuntu, Cantarell, "Noto Sans", "Open Sans", sans-serif`. Segoe UI covers Windows; Ubuntu, Cantarell and Noto Sans cover Linux; Open Sans, loaded from Google Fonts, stays last as the catch-all.
+  - `work-sans`: `"Work Sans", "Avenir Next", "Segoe UI", "Noto Sans", sans-serif`. Avenir Next is the Mac backup if Work Sans fails to load; Segoe UI covers Windows; Noto Sans covers Linux.
+  - `menlo`: `Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace`. Consolas covers Windows; DejaVu Sans Mono and Liberation Mono cover Linux.
+- Style text only through these three family tokens. Never write a font name into a component's CSS, so a change to a stack reaches everything.
+- Seravek is a macOS face. Apple lists it among the "Document-support fonts", which apps get when they ask for it by name, as a CSS font stack does; it does not appear in font menus. Avenir Next ships with macOS as an ordinary installed or downloadable family, Regular through Heavy, so a heading falling back to it gets Avenir Next Medium at 500.
+- Load Work Sans (500) and Open Sans (400, 500 and 700, with italics at 400 and 700) from Google Fonts. Menlo ships with macOS.
 - Seravek on macOS has five weights, each with an italic: ExtraLight, Light, Regular, Medium and Bold. There is no Semibold, so NORD uses no 600: weights are 400 for text, 500 for tab and embed titles, and 700 for bold.
-- `sans` and `mono` keep the theme's original stacks (the platform sans; Hack Nerd Font, then Source Code Pro). Use them only as fallbacks behind the three faces.
+- `sans` and `mono` keep the theme's original stacks (the platform sans; Hack Nerd Font, then Source Code Pro) as a record of the source. NORD's styles don't use them.
 - Body text is `body`: 16px at line height 1.5. UI text is `ui-large` 20px, `ui-medium` 15px, `ui-small` 13px and `ui-smaller` 12px, all at line height 1.3.
 - Headings are Work Sans at weight 500 and step down by 0.2em: `h1` 2.2em through `h6` 1.2em. Each level has its own color, `h1-color` … `h6-color`: red, yellow, green, purple, then two Frost blues. The ladder leaves out orange so links inside headings stay visible.
 - Bold is `bold-weight` (700, Seravek Bold) and colored `bold-color`; italic is colored `italic-color`, which always matches. Bold also sets table heads, today's date, file-type tags and `ui-large` titles.
@@ -141,7 +146,7 @@ These are NORD's own, not the theme's. Each is drawn from the sources' documente
 
 - Nord's color swatch files (`.ase`, `.aco`, `.clr`, `.gpa`, `.gpl`, `.mtl`) and its Less, Sass and Stylus sources. They hold the same sixteen values as the tokens.
 - Nord's logo and artwork. The readme links to them in a separate assets repository, which is not one of these repositories.
-- Font files. Work Sans and Open Sans load from Google Fonts; Seravek and Menlo are macOS system faces and can't be redistributed. The theme's original Hack Nerd Font and Source Code Pro are named in `mono` but not shipped.
+- Font files. Work Sans and Open Sans load from Google Fonts; Seravek, Avenir Next and Menlo are macOS system faces and can't be redistributed. The theme's original Hack Nerd Font and Source Code Pro are named in `mono` but not shipped.
 - Legacy-only variables from `obsidian.css` (Obsidian before 0.16) that `theme.css` replaced, for example `--text-title-h*`, `--vim-cursor` and the old light table head `hsl(218, 27%, 48%)`. Heading sizes are the one thing taken from that file.
 - The theme's screenshots predate a heading-color change (h2 orange → yellow, and so on); the tokens follow the current code.
 - No component library exists in the source; the components here are static renditions of the theme's element styles. Mermaid diagrams have tokens but no preview.

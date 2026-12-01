@@ -5,7 +5,7 @@ Inline code and code blocks set in Menlo, one Frost color (nord8) on a ground on
 ## Use
 - Inline: `code.nd-code`, 0.9em of the surrounding text, padding `code-padding-y` × `code-padding-x`, corners `radius-s`.
 - Block: `pre.nd-pre` holding a `code`, padding `size-4-3` × `size-4-4`, line height 1.3, corners `radius-s`; long lines scroll inside the block.
-- Text `code-normal`, ground `code-background` (nord1 dark, nord6 light), family `menlo` (Menlo, then the platform mono).
+- Text `code-normal`, ground `code-background` (nord1 dark, nord6 light), family `menlo` (Menlo; Consolas on Windows; DejaVu Sans Mono or Liberation Mono on Linux).
 - Syntax colors, where a highlighter adds them, follow Nord's own roles: nord9 keywords and operators, nord8 functions, nord14 strings, nord15 numbers, nord7 types, nord3 comments, nord13 regular expressions and escapes, nord10 imports and @-rules.
 
 ## Contrast
