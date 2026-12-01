@@ -1,0 +1,54 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="en">
+<head><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Work+Sans:wght@500&display=swap">
+<meta charset="utf-8">
+<title>NORD</title>
+<style>
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--background-primary); color: var(--text-normal); font-family: var(--font-sans); overflow: hidden; }
+  .cover { position: relative; height: 288px; overflow: hidden; }
+  .art { position: absolute; top: 0; left: 480px; width: 480px; height: 288px; overflow: hidden; }
+  .art svg { display: block; width: 520px; height: 288px; }
+  .frost { fill: var(--nord8); }
+  .deep { fill: var(--nord10); }
+  .snow { fill: var(--text-normal); }
+  .aurora { fill: var(--nord11); }
+  .cut { fill: var(--background-primary); }
+  .blk { rx: var(--radius-s); }
+  .sq { rx: var(--checkbox-radius); }
+  .words { position: absolute; left: var(--size-4-8); bottom: var(--size-4-8); max-width: 440px; }
+  .name { margin: 0; font-family: var(--font-work-sans, var(--font-sans)); font-size: 120px; line-height: .9; font-weight: 500; letter-spacing: -.01em; color: var(--text-normal); }
+  .tag { margin: var(--size-4-2) 0 0 6px; font-family: var(--font-open-sans, var(--font-sans)); font-size: 14px; line-height: 20px; color: var(--text-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 520 288" width="520" height="288">
+<!--
+  blocks      nord8 (Frost, Nord's own accent) 144×280 bled off the top, the largest · nord10 144×192 · text-normal 176×128 (Snow Storm in dark, Polar Night in light) bled off the right edge · nord11 16×16 once, the accent kept small — ≈30% of 960×288
+  arrangement three slabs of falling height stepping right, bottoms on one line size-4-8 above the edge, size-4-4 gutters; the red square sits on the third slab's top-left corner
+  pattern     a square dot grid cut out of the nord10 slab in background-primary, 8 × 5 dots of size-4-1 at a size-4-4 pitch — "precise, technical": Nord is a palette for editors and terminals, and its checkboxes are square (checkbox-radius 0)
+  scales      sides in size-4-4 multiples; gutters size-4-4; dot size-4-1, pitch size-4-4; slab corners radius-s; dots and the red square checkbox-radius (0)
+-->
+<rect class="frost blk" x="16" y="-24" width="144" height="280" rx="4"/>
+<rect class="deep blk" x="176" y="64" width="144" height="192" rx="4"/>
+<rect class="snow blk" x="336" y="128" width="176" height="128" rx="4"/>
+<rect class="aurora sq" x="336" y="96" width="16" height="16"/>
+<g class="cut">
+<rect class="sq" x="190" y="174" width="4" height="4"/><rect class="sq" x="206" y="174" width="4" height="4"/><rect class="sq" x="222" y="174" width="4" height="4"/><rect class="sq" x="238" y="174" width="4" height="4"/><rect class="sq" x="254" y="174" width="4" height="4"/><rect class="sq" x="270" y="174" width="4" height="4"/><rect class="sq" x="286" y="174" width="4" height="4"/><rect class="sq" x="302" y="174" width="4" height="4"/>
+<rect class="sq" x="190" y="190" width="4" height="4"/><rect class="sq" x="206" y="190" width="4" height="4"/><rect class="sq" x="222" y="190" width="4" height="4"/><rect class="sq" x="238" y="190" width="4" height="4"/><rect class="sq" x="254" y="190" width="4" height="4"/><rect class="sq" x="270" y="190" width="4" height="4"/><rect class="sq" x="286" y="190" width="4" height="4"/><rect class="sq" x="302" y="190" width="4" height="4"/>
+<rect class="sq" x="190" y="206" width="4" height="4"/><rect class="sq" x="206" y="206" width="4" height="4"/><rect class="sq" x="222" y="206" width="4" height="4"/><rect class="sq" x="238" y="206" width="4" height="4"/><rect class="sq" x="254" y="206" width="4" height="4"/><rect class="sq" x="270" y="206" width="4" height="4"/><rect class="sq" x="286" y="206" width="4" height="4"/><rect class="sq" x="302" y="206" width="4" height="4"/>
+<rect class="sq" x="190" y="222" width="4" height="4"/><rect class="sq" x="206" y="222" width="4" height="4"/><rect class="sq" x="222" y="222" width="4" height="4"/><rect class="sq" x="238" y="222" width="4" height="4"/><rect class="sq" x="254" y="222" width="4" height="4"/><rect class="sq" x="270" y="222" width="4" height="4"/><rect class="sq" x="286" y="222" width="4" height="4"/><rect class="sq" x="302" y="222" width="4" height="4"/>
+<rect class="sq" x="190" y="238" width="4" height="4"/><rect class="sq" x="206" y="238" width="4" height="4"/><rect class="sq" x="222" y="238" width="4" height="4"/><rect class="sq" x="238" y="238" width="4" height="4"/><rect class="sq" x="254" y="238" width="4" height="4"/><rect class="sq" x="270" y="238" width="4" height="4"/><rect class="sq" x="286" y="238" width="4" height="4"/><rect class="sq" x="302" y="238" width="4" height="4"/>
+</g>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">NORD</h1>
+<p class="tag">An arctic, north-bluish color palette.</p>
+</div>
+</div>
+</body>
+</html>

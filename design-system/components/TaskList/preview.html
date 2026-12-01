@@ -1,0 +1,20 @@
+<!-- @dsCard group="Content" height=210 subtitle="Square checkboxes; done tasks fade and strike through" -->
+<!doctype html>
+<html lang="en">
+<head><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Work+Sans:wght@500&display=swap"><meta charset="utf-8"><title>Task list</title></head>
+<body>
+<div class="nd-stage">
+  <ul class="nd-tasks">
+    <li class="nd-task"><input class="nd-check" type="checkbox" id="t1" aria-label="Upload offloaded TLS connections"><span class="nd-task-text">When the MTU changes, the driver must upload all offloaded TLS connections.</span></li>
+    <li>
+      <div class="nd-task"><input class="nd-check" type="checkbox" id="t2" aria-label="CFCK context questions"><span class="nd-task-text">CFCK context questions:</span></div>
+      <ul class="nd-tasks">
+        <li class="nd-task is-done"><input class="nd-check" type="checkbox" id="t3" checked aria-label="Opcode size"><span class="nd-task-text">Mid-path command opcode size (8b in CFA and 2b in Crypto).</span></li>
+        <li class="nd-task"><input class="nd-check" type="checkbox" id="t4" aria-label="List fields"><span class="nd-task-text">Why have the list next/prev and generic fields?</span></li>
+      </ul>
+    </li>
+    <li class="nd-task is-done"><input class="nd-check" type="checkbox" id="t5" checked aria-label="Rx resync reply"><span class="nd-task-text">Rx resync reply (new mid-path Tx BD, not a doorbell).</span></li>
+  </ul>
+</div>
+</body>
+</html>
